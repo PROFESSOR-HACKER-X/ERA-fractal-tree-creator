@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fractal Tree Creator — ERA | CODE X</title><link rel="stylesheet" href="style.css"></head><body><main class="wrap">
+<header class="hero"><div class="eyebrow">ERA | CODE X ★ Creative Tool</div><h1>Fractal Tree Creator</h1><p class="lead">Grow a living fractal tree with maths. Tune depth, angle and colour, add wind sway, then download your creation as artwork.</p></header>
+<section class="card"><div class="grid g2">
+ <div><label for="depth">Branch depth <span id="depthVal">9</span></label><input type="range" id="depth" min="4" max="12" value="9"></div>
+ <div><label for="angle">Branch angle <span id="angleVal">24°</span></label><input type="range" id="angle" min="8" max="45" value="24"></div>
+ <div><label for="ratio">Branch shrink <span id="ratioVal">0.78</span></label><input type="range" id="ratio" min="60" max="88" value="78"></div>
+ <div><label for="season">Season</label><select id="season">
+ <option value="spring">Spring Green</option><option value="autumn">Autumn Gold</option>
+ <option value="winter">Winter Silver</option><option value="blossom">Blossom Pink</option></select></div></div>
+ <div style="height:14px"></div><canvas class="stage" id="tree" width="900" height="560" aria-label="Fractal tree canvas"></canvas>
+ <div class="row" style="margin-top:14px"><button class="btn" id="windBtn">▶ Wind sway</button>
+ <button class="btn ghost" id="randomBtn">↻ Random tree</button>
+ <button class="btn ghost" id="downloadBtn">↓ Download PNG</button></div>
+ <div class="status" id="status"></div></section>
+<footer class="brand"><div><strong>DEVELOPER : PROFESSOR | PARI</strong></div><div>TEAM : ERA | FAMILY</div>
+<a class="join" href="https://whatsapp.com/channel/0029VbBGjOwHLHQS9vUIIl27" target="_blank" rel="noopener">★ Join WhatsApp Channel</a></footer>
+</main><script src="script.js"></script></body></html>
